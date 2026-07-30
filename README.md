@@ -15,6 +15,14 @@ This repository is part of the FlyRank AI Capstone program.
 - GitHub
 - Cursor IDE
 
+## Requirements
+
+- Node.js (LTS)
+
+- Git
+
+- Cursor IDE
+
 ## Project Structure
 
 - [README.md](http://README.md)
